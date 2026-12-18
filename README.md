@@ -1,5 +1,5 @@
 # Arduino Autonomous Rover Robot
-
+![Arduino Autonomous Rover](rover-front.jpg)
 An Arduino-based autonomous mobile robot developed to explore obstacle detection, motor control, sensor integration, and embedded system programming.
 
 ## Project Overview

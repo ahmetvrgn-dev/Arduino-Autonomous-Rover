@@ -18,7 +18,13 @@ The robot combines ultrasonic distance measurement, DC motor control, animated O
 - DC Gear Motors
 - 18650 Li-ion Batteries
 - Three-Wheel Robot Chassis
+### Hardware Layout
 
+![Rover Hardware](rover-hardware.jpg)
+
+### Electronic Components
+
+![Rover Top View](rover-top.jpg)
 ## Implemented Features
 
 - Autonomous forward movement
@@ -29,7 +35,9 @@ The robot combines ultrasonic distance measurement, DC motor control, animated O
 - Animated OLED eyes
 - LCD status monitoring
 - Basic autonomous navigation behavior
+### OLED and LCD Display System
 
+![Rover OLED and LCD Displays](rover-display.jpg)
 ## Development and Testing
 
 The project was developed through iterative testing.
@@ -42,7 +50,9 @@ Key development activities included:
 - Integrating OLED and LCD displays
 - Testing obstacle detection and avoidance
 - Evaluating navigation behavior in indoor environments
+### Mechanical Design
 
+![Rover Side View](rover-side.jpg)
 ## Known Limitations
 
 - Narrow obstacles may occasionally be detected late.

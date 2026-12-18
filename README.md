@@ -25,6 +25,7 @@ The robot combines ultrasonic distance measurement, DC motor control, animated O
 ### Electronic Components
 
 ![Rover Top View](rover-top.jpg)
+
 ## Implemented Features
 
 - Autonomous forward movement
@@ -38,6 +39,7 @@ The robot combines ultrasonic distance measurement, DC motor control, animated O
 ### OLED and LCD Display System
 
 ![Rover OLED and LCD Displays](rover-display.jpg)
+
 ## Development and Testing
 
 The project was developed through iterative testing.
@@ -53,6 +55,13 @@ Key development activities included:
 ### Mechanical Design
 
 ![Rover Side View](rover-side.jpg)
+
+### Autonomous Rover Demonstration
+
+Watch the 27-second demonstration video of the robot prototype.
+
+[▶ Watch Rover Demonstration Video](rover-demo.mp4)
+
 ## Known Limitations
 
 - Narrow obstacles may occasionally be detected late.
